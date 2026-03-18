@@ -1,2 +1,3 @@
-# test_version
-private,test version
+# はじめに
+テストバージョンのリポジトリです。
+過去に作成したスクリプト等を公開する予定です。
